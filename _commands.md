@@ -34,3 +34,28 @@ php artisan make:controller OrderController -r
 php artisan make:controller OrderController -r --api
 ```
 
+## Database Migrations commands
+### Create a migration -> create a table
+```bash
+php artisan make:migration create_posts
+```
+### Run pending migrations
+```bash
+php artisan migrate
+```
+### Undo last **batch**
+```bash
+php artisan migrate:rollback
+```
+### Undo specific steps
+```bash
+php artisan migrate:rollback --step=4
+```
+### Rollback then migrate in one command
+```bash
+php artisan migrate:refresh
+```
+### Drop all tables and run the migration from start
+```bash
+php artisan migrate:fresh
+```
