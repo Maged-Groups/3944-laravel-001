@@ -59,3 +59,25 @@ php artisan migrate:refresh
 ```bash
 php artisan migrate:fresh
 ```
+
+
+## List all routes
+```bash
+php artisan route:list
+php artisan r:l
+
+# API routes only
+php artisan r:l --path=api
+```
+
+## Make models
+```bash
+php artisan make:model Post
+php artisan make:model Post -m
+php artisan make:model Post -c
+php artisan make:model Post -cr
+php artisan make:model Post -mcr
+
+# All 8 classes with api resource controller
+php artisan make:model PostStatus -a --api
+```
